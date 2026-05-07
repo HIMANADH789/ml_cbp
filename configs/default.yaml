@@ -1,0 +1,31 @@
+project:
+  name: "Hydraulic-Condition-Pipeline"
+  seed: 42
+  device: "cpu"
+
+data:
+  raw_dir: "data/raw"
+  dataset_name: "arnabbiswas1/hydraulic-system-condition-monitoring"
+  targets: ["cooler_condition", "valve_condition", "pump_leakage", "accumulator"]
+  normalize: "zscore"
+  train_ratio: 0.7
+  test_ratio: 0.3
+  n_splits: 3
+
+features:
+  wavelet: "db4"
+  level: 4
+  statistics: ["energy", "entropy", "mean", "std", "kurtosis"]
+
+training:
+  search_method: "grid"
+  exp_name: "wacsk_svm_hydraulic"
+
+logging:
+  level: "INFO"
+  save_dir: "runs"
+
+visualization:
+  save_dir: "reports/figures"
+  dpi: 300
+  style: "seaborn-v0_8-whitegrid"

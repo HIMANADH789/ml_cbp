@@ -1,0 +1,90 @@
+{
+  "cooler_condition": {
+    "logreg": {
+      "cv_score": 0.9987029831387808,
+      "train_time": 3.0181539058685303,
+      "model_path": "runs\\wacsk_svm_hydraulic\\cooler_condition_logreg.pkl"
+    },
+    "svm_linear": {
+      "cv_score": 0.9980544747081712,
+      "train_time": 2.7056939601898193,
+      "model_path": "runs\\wacsk_svm_hydraulic\\cooler_condition_svm_linear.pkl"
+    },
+    "svm_poly": {
+      "cv_score": 0.9818543563396421,
+      "train_time": 3.5010037422180176,
+      "model_path": "runs\\wacsk_svm_hydraulic\\cooler_condition_svm_poly.pkl"
+    },
+    "wacsk_svm": {
+      "cv_score": 0.9987029831387808,
+      "train_time": 12.602105855941772,
+      "model_path": "runs\\wacsk_svm_hydraulic\\cooler_condition_wacsk_svm.pkl"
+    }
+  },
+  "valve_condition": {
+    "logreg": {
+      "cv_score": 0.9993514915693904,
+      "train_time": 0.1861269474029541,
+      "model_path": "runs\\wacsk_svm_hydraulic\\valve_condition_logreg.pkl"
+    },
+    "svm_linear": {
+      "cv_score": 0.9993527508090615,
+      "train_time": 0.5110645294189453,
+      "model_path": "runs\\wacsk_svm_hydraulic\\valve_condition_svm_linear.pkl"
+    },
+    "svm_poly": {
+      "cv_score": 0.9863926561142383,
+      "train_time": 1.5881824493408203,
+      "model_path": "runs\\wacsk_svm_hydraulic\\valve_condition_svm_poly.pkl"
+    },
+    "wacsk_svm": {
+      "cv_score": 0.9987029831387808,
+      "train_time": 11.637840747833252,
+      "model_path": "runs\\wacsk_svm_hydraulic\\valve_condition_wacsk_svm.pkl"
+    }
+  },
+  "pump_leakage": {
+    "logreg": {
+      "cv_score": 0.9196365834309242,
+      "train_time": 0.30364012718200684,
+      "model_path": "runs\\wacsk_svm_hydraulic\\pump_leakage_logreg.pkl"
+    },
+    "svm_linear": {
+      "cv_score": 0.9598176620956268,
+      "train_time": 1.0773210525512695,
+      "model_path": "runs\\wacsk_svm_hydraulic\\pump_leakage_svm_linear.pkl"
+    },
+    "svm_poly": {
+      "cv_score": 0.7051213277423093,
+      "train_time": 1.4985487461090088,
+      "model_path": "runs\\wacsk_svm_hydraulic\\pump_leakage_svm_poly.pkl"
+    },
+    "wacsk_svm": {
+      "cv_score": 0.9598138843766134,
+      "train_time": 11.638946533203125,
+      "model_path": "runs\\wacsk_svm_hydraulic\\pump_leakage_wacsk_svm.pkl"
+    }
+  },
+  "accumulator": {
+    "logreg": {
+      "cv_score": 0.8613224535025751,
+      "train_time": 0.3146953582763672,
+      "model_path": "runs\\wacsk_svm_hydraulic\\accumulator_logreg.pkl"
+    },
+    "svm_linear": {
+      "cv_score": 0.8976049261455933,
+      "train_time": 0.9667766094207764,
+      "model_path": "runs\\wacsk_svm_hydraulic\\accumulator_svm_linear.pkl"
+    },
+    "svm_poly": {
+      "cv_score": 0.6487401307090779,
+      "train_time": 1.6801440715789795,
+      "model_path": "runs\\wacsk_svm_hydraulic\\accumulator_svm_poly.pkl"
+    },
+    "wacsk_svm": {
+      "cv_score": 0.9442710891163916,
+      "train_time": 11.96939468383789,
+      "model_path": "runs\\wacsk_svm_hydraulic\\accumulator_wacsk_svm.pkl"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+[2026-04-28 08:49:14] [INFO] hydraulic — Config loaded from configs/default.yaml
+[2026-04-28 08:49:14] [INFO] hydraulic — Extracting features from scratch...
+[2026-04-28 08:50:34] [INFO] hydraulic — Data split: Train (1543, 385), Test (662, 385)
+[2026-04-28 08:50:34] [INFO] hydraulic — ==================================================
+[2026-04-28 08:50:34] [INFO] hydraulic — Starting Grid Search for Target: cooler_condition
+[2026-04-28 08:50:34] [INFO] hydraulic — ==================================================
+[2026-04-28 08:50:50] [INFO] hydraulic — ==================================================
+[2026-04-28 08:50:50] [INFO] hydraulic — Starting Grid Search for Target: valve_condition
+[2026-04-28 08:50:50] [INFO] hydraulic — ==================================================
+[2026-04-28 08:50:55] [INFO] hydraulic — ==================================================
+[2026-04-28 08:50:55] [INFO] hydraulic — Starting Grid Search for Target: pump_leakage
+[2026-04-28 08:50:55] [INFO] hydraulic — ==================================================
+[2026-04-28 08:51:00] [INFO] hydraulic — ==================================================
+[2026-04-28 08:51:00] [INFO] hydraulic — Starting Grid Search for Target: accumulator
+[2026-04-28 08:51:00] [INFO] hydraulic — ==================================================
+[2026-04-28 08:51:06] [INFO] hydraulic — ==================================================
+[2026-04-28 08:51:06] [INFO] hydraulic — Training complete. Outputs saved in runs\wacsk_svm_hydraulic
+[2026-04-28 08:51:06] [INFO] hydraulic — Best models selected:
+[2026-04-28 08:51:06] [INFO] hydraulic —   cooler_condition: logreg
+[2026-04-28 08:51:06] [INFO] hydraulic —   valve_condition: svm_linear
+[2026-04-28 08:51:06] [INFO] hydraulic —   pump_leakage: svm_linear
+[2026-04-28 08:51:06] [INFO] hydraulic —   accumulator: svm_linear
+[2026-04-28 09:08:04] [INFO] eval — Loading test data...
+[2026-04-28 09:08:07] [INFO] eval — Evaluating target: cooler_condition
+[2026-04-28 09:08:07] [INFO] eval — Test Accuracy (logreg): 0.9955
+[2026-04-28 09:08:07] [INFO] eval — Computing feature importance (this may take a moment)...
+[2026-04-28 09:08:16] [INFO] eval — Evaluating target: valve_condition
+[2026-04-28 09:08:16] [INFO] eval — Test Accuracy (svm_linear): 0.9970
+[2026-04-28 09:08:17] [INFO] eval — Computing feature importance (this may take a moment)...
+[2026-04-28 09:08:20] [INFO] eval — Evaluating target: pump_leakage
+[2026-04-28 09:08:20] [INFO] eval — Test Accuracy (svm_linear): 0.9940
+[2026-04-28 09:08:21] [INFO] eval — Computing feature importance (this may take a moment)...
+[2026-04-28 09:08:26] [INFO] eval — Evaluating target: accumulator
+[2026-04-28 09:08:26] [INFO] eval — Test Accuracy (svm_linear): 0.8882
+[2026-04-28 09:08:26] [INFO] eval — Computing feature importance (this may take a moment)...
+[2026-04-28 09:08:32] [INFO] eval — Evaluation complete. Check out the report at runs\wacsk_svm_hydraulic/summary.md
+[2026-05-07 21:10:28] [INFO] hydraulic — Config loaded from configs/default.yaml
+[2026-05-07 21:10:28] [INFO] hydraulic — Loading cached features from runs\wacsk_svm_hydraulic\features_cache.pkl
+[2026-05-07 21:10:28] [INFO] hydraulic — Data split: Train (1543, 385), Test (662, 385)
+[2026-05-07 21:10:28] [INFO] hydraulic — ==================================================
+[2026-05-07 21:10:28] [INFO] hydraulic — Starting Grid Search for Target: cooler_condition
+[2026-05-07 21:10:28] [INFO] hydraulic — ==================================================
+[2026-05-07 21:10:49] [INFO] hydraulic — ==================================================
+[2026-05-07 21:10:49] [INFO] hydraulic — Starting Grid Search for Target: valve_condition
+[2026-05-07 21:10:49] [INFO] hydraulic — ==================================================
+[2026-05-07 21:11:03] [INFO] hydraulic — ==================================================
+[2026-05-07 21:11:03] [INFO] hydraulic — Starting Grid Search for Target: pump_leakage
+[2026-05-07 21:11:03] [INFO] hydraulic — ==================================================
+[2026-05-07 21:11:18] [INFO] hydraulic — ==================================================
+[2026-05-07 21:11:18] [INFO] hydraulic — Starting Grid Search for Target: accumulator
+[2026-05-07 21:11:18] [INFO] hydraulic — ==================================================
+[2026-05-07 21:11:33] [INFO] hydraulic — ==================================================
+[2026-05-07 21:11:33] [INFO] hydraulic — Training complete. Outputs saved in runs\wacsk_svm_hydraulic
+[2026-05-07 21:11:33] [INFO] hydraulic — Best models selected:
+[2026-05-07 21:11:33] [INFO] hydraulic —   cooler_condition: logreg
+[2026-05-07 21:11:33] [INFO] hydraulic —   valve_condition: svm_linear
+[2026-05-07 21:11:33] [INFO] hydraulic —   pump_leakage: svm_linear
+[2026-05-07 21:11:33] [INFO] hydraulic —   accumulator: wacsk_svm
+[2026-05-07 21:17:27] [INFO] hydraulic — Config loaded from configs/default.yaml
+[2026-05-07 21:17:27] [INFO] hydraulic — Loading cached features from runs\wacsk_svm_hydraulic\features_cache.pkl
+[2026-05-07 21:17:27] [INFO] hydraulic — Data split: Train (1543, 385), Test (662, 385)
+[2026-05-07 21:17:27] [INFO] hydraulic — ==================================================
+[2026-05-07 21:17:27] [INFO] hydraulic — Starting Grid Search for Target: cooler_condition
+[2026-05-07 21:17:27] [INFO] hydraulic — ==================================================
+[2026-05-07 21:28:30] [INFO] eval — Loading test data...
+[2026-05-07 21:28:34] [INFO] eval — Evaluating target: cooler_condition
+[2026-05-07 21:28:34] [INFO] eval — Test Accuracy (logreg): 0.9955
+[2026-05-07 21:28:35] [INFO] eval — Computing feature importance (this may take a moment)...
+[2026-05-07 21:28:43] [INFO] eval — Evaluating target: valve_condition
+[2026-05-07 21:28:43] [INFO] eval — Test Accuracy (svm_linear): 0.9970
+[2026-05-07 21:28:44] [INFO] eval — Computing feature importance (this may take a moment)...
+[2026-05-07 21:28:48] [INFO] eval — Evaluating target: pump_leakage
+[2026-05-07 21:28:48] [INFO] eval — Test Accuracy (svm_linear): 0.9940
+[2026-05-07 21:28:48] [INFO] eval — Computing feature importance (this may take a moment)...
+[2026-05-07 21:28:53] [INFO] eval — Evaluating target: accumulator
+[2026-05-07 21:28:53] [INFO] eval — Test Accuracy (wacsk_svm): 0.9592
+[2026-05-07 21:28:54] [INFO] eval — Computing feature importance (this may take a moment)...
+[2026-05-07 21:29:20] [INFO] eval — Evaluation complete. Check out the report at runs\wacsk_svm_hydraulic/summary.md
